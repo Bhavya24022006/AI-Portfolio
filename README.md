@@ -215,13 +215,9 @@ Perfect for:
 
 ## Author 
 
--[@Vibha](https://github.com/Vibha17)
+-[@Bhavya](https://github.com/Bhavya24022006)
 
--[@Aryan](https://github.com/aryanthepain)
-
--[@Tejas](https://github.com/Vibha17)
-
--[@Vaishnavi](https://github.com/Vibha17)
+ 
 
 
 
