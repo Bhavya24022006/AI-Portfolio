@@ -80,11 +80,11 @@ Perfect for:
 
    ```bash
    # Clone with default name
-   git clone https://github.com/Vibha17/CV_creator
+   git clone https://github.com/Bhavya24022006/AI-Portfolio
    ```
    ```bash
    # Or clone with custom name
-   git clone https://github.com/Vibha17/CV_creator your-project-name
+   git clonehttps://github.com/Bhavya24022006/AI-Portfolio your-project-name
    ```
 
 2. **Navigate to Project Directory**
