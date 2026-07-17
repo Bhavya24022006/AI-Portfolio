@@ -52,7 +52,6 @@ Perfect for:
 - **Framework**: React.js
 - **Animation**: framer-motion
 - **Styling**: Tailwind CSS
-- **Library**: SweetAlert2
 
 ### Backend
 - **Runtime**: Node.js
