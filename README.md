@@ -67,7 +67,7 @@ Perfect for:
 - MongoDB (v4.4 or higher)
 - Google Cloud Platform account
 - Gemini API access
-- open API access
+<!-- - open API access -->
 
 ### Step-by-Step Setup
 
