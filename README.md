@@ -35,9 +35,6 @@ Perfect for:
   - Drag-and-Drop control for fine-tuning layout and element placement  
   - Live preview that updates as you edit
 
-- 🎨 **Color Palette Customization**  
-  - Personalize your portfolio’s look with a variety of theme options
-
 ### 🚀 Deployment & Export
 - ⚡ **One-Click Deployment**  
   - Instantly publish your portfolio to a live URL
@@ -185,9 +182,7 @@ Perfect for:
 ### 5️⃣ Customize
 ✨ Fine-tune your portfolio with:
 - **Drag-and-Drop Editor**
-- **Color Palette Customization**
 - **Real-time Preview**
-- **Component Library**
 
 ### 6️⃣ Deploy
   
