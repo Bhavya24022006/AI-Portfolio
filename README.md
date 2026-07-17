@@ -27,8 +27,7 @@ Perfect for:
   - Google OAuth 2.0 integration  
   - Secure session management
 
-- 👥 **Collaborative Editing**  
-  - Real-time multi-user collaboration
+ 
 
 ### User Experience
 - 🎯 **Intuitive Interface**  
@@ -62,7 +61,7 @@ Perfect for:
 - **Runtime**: Node.js
 - **Framework**: Express.js
 - **Database**: MongoDB
-- **AI Integration**: Anthropic Claude API
+- **AI Integration**: Google Gemini API
 
 ## 📦 Installation
 
@@ -71,7 +70,7 @@ Perfect for:
 - npm (v6 or higher)
 - MongoDB (v4.4 or higher)
 - Google Cloud Platform account
-- Anthropic API access
+- Gemini API access
 - open API access
 
 ### Step-by-Step Setup
@@ -132,7 +131,7 @@ Perfect for:
    MONGODB_URI=your_db_url
    
    # API Keys
-   CLAUDE_API_KEY=your_anthropic_api_key
+   GEMINI_API_KEY=your_api_key
   
    ```
    Create `.env`file in the frontend directory:
@@ -158,18 +157,7 @@ Perfect for:
 ### Landing Page
 ![image](https://i.ibb.co/wNTJz2gg/Screenshot-2025-02-03-012759.png)
 
-### Prompt space
-![image](https://i.ibb.co/YB9Q91DR/Screenshot-2025-02-03-013144.png)
-
-### Explore Page
-![image](https://i.ibb.co/whtqM7Vq/explore.jpg)
-
-### Profile  Page
-![image](https://i.ibb.co/HfMDQqH8/suck.jpg)
-
-
-### Generated preview Page
-![image](https://i.ibb.co/zhGn5mBv/preview.jpg)
+ 
 
 ### Generated codebase Page
 ![image](https://i.ibb.co/k6BM0Tyy/main-2.jpg)
@@ -201,16 +189,13 @@ Perfect for:
 - **Real-time Preview**
 - **Component Library**
 
-### 6️⃣ Collaborate & Deploy
-🤝 Work seamlessly with your team  
+### 6️⃣ Deploy
+  
 📱 Preview across devices  
 🚀 Deploy with one click  
 💾 Download the source code if needed
 
-### 7️⃣ Explore & Innovate
-🌍 Discover public portfolios, copy them, and make them your own.  
-🛠️ Enhance, customize, and improve upon existing ideas.  
-🚀 Collaborate and innovate to build something unique!
+ 
 
 
 ## Author 
@@ -223,8 +208,4 @@ Perfect for:
 
 
 
----
-
-<div align="center">
-  Made with ❤️ by the HexCode Team
-</div>
+ ----
